@@ -1,0 +1,22 @@
+# Python caches and environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+
+# Database files
+backend/database.db
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Local configuration and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
