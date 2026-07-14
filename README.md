@@ -8,14 +8,14 @@ EndpointSentinel is a lightweight Endpoint Detection and Response (EDR) prototyp
 
 ```mermaid
 graph TD
-    subgraph Host Endpoint (Local Machine)
+    subgraph "Host Endpoint (Local Machine)"
         Agent[Python EDR Agent]
         ProcessMonitor[Process Auditor] --> Agent
         RegistryMonitor[Registry Autostart Monitor] --> Agent
         FileWatcher[Polling File System Watcher] --> Agent
     end
 
-    subgraph Central Management Console
+    subgraph "Central Management Console"
         Backend[Flask REST API Server]
         DB[(SQLite Database)]
         CorrelationEngine[Threat Correlation Engine]
@@ -25,7 +25,7 @@ graph TD
         Backend -->|3. Threat Chain Analysis| CorrelationEngine
     end
 
-    subgraph Security Operations Center
+    subgraph "Security Operations Center"
         Frontend[React + Tailwind CSS v4 Dashboard]
         Frontend -->|4. Poll live telemetry /api/alerts| Backend
     end
