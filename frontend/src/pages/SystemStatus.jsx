@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Activity, Shield, CheckCircle, AlertTriangle, Monitor, Clock } from 'lucide-react';
 
-const API_BASE = "http://127.0.0.1:5000/api";
+const API_BASE = "/api";
 
 export default function SystemStatus() {
   const [agents, setAgents] = useState([]);

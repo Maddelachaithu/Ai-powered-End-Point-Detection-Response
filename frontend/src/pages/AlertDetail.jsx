@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { X, ShieldAlert, Cpu, Terminal, FileCode, CheckCircle, Shield } from 'lucide-react';
 
-const API_BASE = "http://127.0.0.1:5000/api";
+const API_BASE = "/api";
 
 export default function AlertDetail({ alertId, onClose }) {
   const [alert, setAlert] = useState(null);

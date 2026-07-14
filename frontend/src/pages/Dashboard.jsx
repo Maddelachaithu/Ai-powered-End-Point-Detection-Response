@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { AlertOctagon, ShieldAlert, Wifi, Clock, Terminal, Calendar, SlidersHorizontal, Eye, Play, Sparkles } from 'lucide-react';
 
-const API_BASE = "http://127.0.0.1:5000/api";
+const API_BASE = "/api";
 
 export default function Dashboard({ onSelectAlert }) {
   const [alerts, setAlerts] = useState([]);
